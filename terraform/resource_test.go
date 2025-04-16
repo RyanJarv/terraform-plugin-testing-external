@@ -10,8 +10,8 @@ import (
 
 	"github.com/hashicorp/go-cty/cty"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/configs/configschema"
-	"github.com/hashicorp/terraform-plugin-testing/internal/configs/hcl2shim"
+	"github.com/hashicorp/terraform-plugin-testing/external/configs/configschema"
+	"github.com/hashicorp/terraform-plugin-testing/external/configs/hcl2shim"
 )
 
 func TestResourceConfigGet(t *testing.T) {

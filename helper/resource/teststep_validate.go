@@ -8,8 +8,8 @@ import (
 	"fmt"
 
 	"github.com/hashicorp/terraform-plugin-testing/config"
-	"github.com/hashicorp/terraform-plugin-testing/internal/logging"
-	"github.com/hashicorp/terraform-plugin-testing/internal/teststep"
+	"github.com/hashicorp/terraform-plugin-testing/external/logging"
+	"github.com/hashicorp/terraform-plugin-testing/external/teststep"
 )
 
 // testStepValidateRequest contains data for the (TestStep).validate() method.

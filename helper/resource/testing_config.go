@@ -7,9 +7,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/logging"
+	"github.com/hashicorp/terraform-plugin-testing/external/logging"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/plugintest"
+	"github.com/hashicorp/terraform-plugin-testing/external/plugintest"
 )
 
 func testStepTaint(ctx context.Context, step TestStep, wd *plugintest.WorkingDir) error {

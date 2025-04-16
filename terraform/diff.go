@@ -15,8 +15,8 @@ import (
 
 	"github.com/hashicorp/go-cty/cty"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/configs/configschema"
-	"github.com/hashicorp/terraform-plugin-testing/internal/configs/hcl2shim"
+	"github.com/hashicorp/terraform-plugin-testing/external/configs/configschema"
+	"github.com/hashicorp/terraform-plugin-testing/external/configs/hcl2shim"
 )
 
 // diffChangeType is an enum with the kind of changes a diff has planned.

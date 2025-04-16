@@ -16,9 +16,9 @@ import (
 
 	"github.com/hashicorp/terraform-exec/tfexec"
 	"github.com/hashicorp/terraform-plugin-testing/config"
-	"github.com/hashicorp/terraform-plugin-testing/internal/logging"
-	"github.com/hashicorp/terraform-plugin-testing/internal/plugintest"
-	"github.com/hashicorp/terraform-plugin-testing/internal/teststep"
+	"github.com/hashicorp/terraform-plugin-testing/external/logging"
+	"github.com/hashicorp/terraform-plugin-testing/external/plugintest"
+	"github.com/hashicorp/terraform-plugin-testing/external/teststep"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
 	"github.com/hashicorp/terraform-plugin-testing/tfversion"
 )

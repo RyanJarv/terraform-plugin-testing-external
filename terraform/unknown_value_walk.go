@@ -6,7 +6,7 @@ package terraform
 import (
 	"reflect"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/configs/hcl2shim"
+	"github.com/hashicorp/terraform-plugin-testing/external/configs/hcl2shim"
 )
 
 // unknownValueWalk is a reimplementation of the prior walk() logic from

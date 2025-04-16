@@ -9,7 +9,7 @@ import (
 
 	"github.com/hashicorp/go-version"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/plugintest"
+	"github.com/hashicorp/terraform-plugin-testing/external/plugintest"
 	"github.com/hashicorp/terraform-plugin-testing/tfversion"
 
 	testinginterface "github.com/mitchellh/go-testing-interface"

@@ -12,10 +12,10 @@ import (
 	"github.com/hashicorp/terraform-plugin-sdk/v2/helper/schema"
 
 	"github.com/hashicorp/terraform-plugin-testing/compare"
+	"github.com/hashicorp/terraform-plugin-testing/external/testing/testprovider"
+	"github.com/hashicorp/terraform-plugin-testing/external/testing/testsdk/providerserver"
+	"github.com/hashicorp/terraform-plugin-testing/external/testing/testsdk/resource"
 	r "github.com/hashicorp/terraform-plugin-testing/helper/resource"
-	"github.com/hashicorp/terraform-plugin-testing/internal/testing/testprovider"
-	"github.com/hashicorp/terraform-plugin-testing/internal/testing/testsdk/providerserver"
-	"github.com/hashicorp/terraform-plugin-testing/internal/testing/testsdk/resource"
 	"github.com/hashicorp/terraform-plugin-testing/statecheck"
 	"github.com/hashicorp/terraform-plugin-testing/tfjsonpath"
 	"github.com/hashicorp/terraform-plugin-testing/tfversion"

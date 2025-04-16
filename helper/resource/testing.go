@@ -28,9 +28,9 @@ import (
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
 	"github.com/hashicorp/terraform-plugin-testing/tfversion"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/addrs"
-	"github.com/hashicorp/terraform-plugin-testing/internal/logging"
-	"github.com/hashicorp/terraform-plugin-testing/internal/plugintest"
+	"github.com/hashicorp/terraform-plugin-testing/external/addrs"
+	"github.com/hashicorp/terraform-plugin-testing/external/logging"
+	"github.com/hashicorp/terraform-plugin-testing/external/plugintest"
 )
 
 // flagSweep is a flag available when running tests on the command line. It

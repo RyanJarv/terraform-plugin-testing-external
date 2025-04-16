@@ -7,7 +7,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/configs/hcl2shim"
+	"github.com/hashicorp/terraform-plugin-testing/external/configs/hcl2shim"
 )
 
 func TestUnknownValueWalk(t *testing.T) {

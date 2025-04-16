@@ -12,8 +12,8 @@ import (
 
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/addrs"
-	"github.com/hashicorp/terraform-plugin-testing/internal/tfdiags"
+	"github.com/hashicorp/terraform-plugin-testing/external/addrs"
+	"github.com/hashicorp/terraform-plugin-testing/external/tfdiags"
 )
 
 type shimmedState struct {

@@ -20,8 +20,8 @@ import (
 	"github.com/hashicorp/go-cty/cty"
 	"github.com/hashicorp/go-uuid"
 
-	"github.com/hashicorp/terraform-plugin-testing/internal/addrs"
-	"github.com/hashicorp/terraform-plugin-testing/internal/configs/hcl2shim"
+	"github.com/hashicorp/terraform-plugin-testing/external/addrs"
+	"github.com/hashicorp/terraform-plugin-testing/external/configs/hcl2shim"
 )
 
 const (

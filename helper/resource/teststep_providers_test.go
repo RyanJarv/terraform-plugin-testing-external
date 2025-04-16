@@ -25,11 +25,11 @@ import (
 	"github.com/hashicorp/terraform-plugin-sdk/v2/helper/schema"
 
 	"github.com/hashicorp/terraform-plugin-testing/config"
-	"github.com/hashicorp/terraform-plugin-testing/internal/plugintest"
-	"github.com/hashicorp/terraform-plugin-testing/internal/testing/testprovider"
-	"github.com/hashicorp/terraform-plugin-testing/internal/testing/testsdk/providerserver"
-	"github.com/hashicorp/terraform-plugin-testing/internal/testing/testsdk/resource"
-	"github.com/hashicorp/terraform-plugin-testing/internal/teststep"
+	"github.com/hashicorp/terraform-plugin-testing/external/plugintest"
+	"github.com/hashicorp/terraform-plugin-testing/external/testing/testprovider"
+	"github.com/hashicorp/terraform-plugin-testing/external/testing/testsdk/providerserver"
+	"github.com/hashicorp/terraform-plugin-testing/external/testing/testsdk/resource"
+	"github.com/hashicorp/terraform-plugin-testing/external/teststep"
 	"github.com/hashicorp/terraform-plugin-testing/terraform"
 	"github.com/hashicorp/terraform-plugin-testing/tfversion"
 )
